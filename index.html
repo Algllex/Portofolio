@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio Pribadi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <a class="brand" href="#home" data-text="nama"></a>
+      <a href="#about">Tentang</a>
+      <a href="#portfolio">Portofolio</a>
+      <a href="#resume">CV</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero" id="home">
+      <div class="container">
+        <div>
+          <p class="soft">Halo, saya</p>
+          <h1 data-text="nama"></h1>
+          <h3 data-text="headline"></h3>
+          <p class="soft" data-text="posisi"></p>
+          <a class="btn" href="#portfolio">Lihat karya</a>
+          <a class="btn btn-line" href="#resume">Lihat CV</a>
+        </div>
+        <div class="photo">
+          Foto
+          <img src="img/foto/foto.jpg" alt="Foto profil" onerror="this.remove()">
+        </div>
+      </div>
+    </header>
+
+    <section class="band" id="about">
+      <div class="container">
+        <h2>About me</h2>
+        <p data-text="bio"></p>
+        <div class="cols">
+          <div><h3>Pendidikan</h3><p data-text="pendidikan"></p></div>
+          <div><h3>Kompetensi</h3><p data-text="kompetensi"></p></div>
+          <div><h3>Arah karier</h3><p data-text="karier"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="container">
+        <h2>Portofolio</h2>
+        <div id="projects"></div>
+      </div>
+    </section>
+
+    <section class="band" id="resume">
+      <div class="container docs">
+        <div>
+          <h2>Resume / CV</h2>
+          <a class="btn" href="files/cv.pdf" target="_blank">Buka PDF</a>
+        </div>
+        <div>
+          <h2>Portofolio</h2>
+          <a class="btn" href="files/portofolio.pdf" target="_blank">Buka PDF</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container social">
+      <a href="https://www.linkedin.com/in/ahmad-algifari2004" target="_blank" rel="noopener" class="li">
+        <img src="img/icon/linkedin.png" alt="" onerror="this.remove()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6 M20 4l-9 9 M19 14v6H4V5h6"/></svg><span>LinkedIn</span>
+      </a>
+      <a href="mailto:algifari141004@gmail.com" class="gm">
+        <img src="img/icon/gmail.png" alt="" onerror="this.remove()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg><span>Gmail</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
